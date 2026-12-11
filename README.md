@@ -25,15 +25,15 @@ The line won a 20-candidate pairwise contest (see `BUILD-BRIEF.md` for the
 full bracket, scores per judge criterion, and the final duels against the
 watch screen's finalists). It beat the screen winner C4 — the 600-retry
 "resilience" line — by adding a hard metric (41 tests) to its double
-payoff.
+payoff. Gate score 24/25.
 
 ## How it works
 
-`main.py` holds the line as a single constant. It validates the text
-against the gate — UTF-8, 1–160 characters, not only whitespace, single
-line, no leading/trailing whitespace — then writes the UTF-8 bytes to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (or `output/entry.txt` locally) with no
-trailing newline.
+`main.py` builds the line from three named segments (shipped / working /
+blocker), validates it against the gate — UTF-8, 1–160 characters, not
+only whitespace, single line, no leading/trailing whitespace — then
+writes the UTF-8 bytes to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or
+`output/entry.txt` locally) with no trailing newline.
 
 Run it:
 
